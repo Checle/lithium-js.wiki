@@ -6,7 +6,7 @@
     closing_issue = issue
     tag = issue
 
-    string = *(ALPHA / DIGIT / " " / "," / ";")
+    string = 1*(ALPHA / DIGIT / " " / "," / ";")
     topic = string
 
     message = [closing_issue] [topic ":"] string *tag
